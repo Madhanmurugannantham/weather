@@ -56,6 +56,7 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 - Displays temperature, humidity, min/max temperature, and weather conditions
 - Clean and responsive UI
 - Error handling for invalid cities
+- Date selection feature for planning purposes
 
 ## Learn More
 
